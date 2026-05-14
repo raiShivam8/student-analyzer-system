@@ -1,0 +1,72 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+
+body{
+    min-height:100vh;
+    padding:30px;
+    background:linear-gradient(135deg,#170C79,#56B6C6,#8ACBD0);
+}
+
+.students-container{max-width:1200px;margin:auto}
+
+.page-header{text-align:center;margin-bottom:30px}
+.page-header h2{color:#EFE3CA;font-size:38px}
+.page-header p{color:#EFE3CA;opacity:.85}
+
+.table-card{
+    background:#EFE3CA;
+    padding:22px;
+    border-radius:24px;
+    box-shadow:0 16px 40px rgba(23,12,121,.25);
+    height:500px;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+}
+
+.table-responsive{
+    flex:1;
+    overflow:auto;
+    border-radius:16px;
+    border:1px solid #8ACBD0;
+}
+
+table{
+    width:100%;
+    min-width:700px;
+    border-collapse:collapse;
+    background:#fffaf0;
+}
+
+th{
+    position:sticky;
+    top:0;
+    background:#170C79;
+    color:#EFE3CA;
+    padding:15px;
+    text-align:left;
+}
+
+td{
+    padding:14px;
+    border-bottom:1px solid #8ACBD0;
+    color:#170C79;
+}
+
+tr:hover td{background:#e7f7f8}
+.student-name{font-weight:700}
+
+.back-btn{text-align:center;margin-top:22px}
+.back-btn a{
+    background:#EFE3CA;
+    color:#170C79;
+    padding:12px 22px;
+    border-radius:14px;
+    text-decoration:none;
+    font-weight:700;
+}
+
+@media(max-width:768px){
+    body{padding:18px}
+    .table-card{height:420px;padding:16px}
+    .page-header h2{font-size:28px}
+}

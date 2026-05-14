@@ -1,0 +1,136 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:linear-gradient(135deg,#170C79,#56B6C6,#8ACBD0);
+}
+
+.student-card{
+    width:100%;
+    max-width:540px;
+    background:#EFE3CA;
+    padding:38px;
+    border-radius:24px;
+    box-shadow:0 16px 40px rgba(23,12,121,.25);
+    border-top:7px solid #56B6C6;
+}
+
+.card-header{text-align:center;margin-bottom:28px}
+
+.card-header h2{color:#170C79;font-size:32px}
+.card-header p{color:#170C79;opacity:.75}
+
+.form-group{margin-bottom:18px}
+
+.form-group input{
+    width:100%;
+    padding:14px;
+    border:1px solid #8ACBD0;
+    border-radius:14px;
+    background:#fffaf0;
+    outline:none;
+}
+
+.form-group input:focus{
+    border-color:#170C79;
+    box-shadow:0 0 0 4px rgba(86,182,198,.25);
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:0;
+    border-radius:14px;
+    background:#170C79;
+    color:#EFE3CA;
+    font-weight:700;
+}
+
+button:hover{background:#56B6C6;color:#170C79}
+
+.back-btn{text-align:center;margin-top:20px}
+.back-btn a{color:#170C79;font-weight:700}
+
+@media(max-width:600px){
+    .student-card{padding:28px}
+}
+
+
+.subjects-wrapper{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:10px;
+}
+
+.subject-box{
+    cursor:pointer;
+}
+
+.subject-box input{
+    display:none;
+}
+
+.subject-box span{
+    display:inline-block;
+    padding:10px 18px;
+    border-radius:30px;
+    border:2px solid #56B6C6;
+    background:#EFE3CA;
+    color:#170C79;
+    font-weight:700;
+    transition:.3s;
+}
+
+.subject-box input:checked + span{
+    background:#56B6C6;
+    color:#170C79;
+    border-color:#56B6C6;
+    transform:scale(1.05);
+}
+
+.subject-title{
+    display:block;
+    margin-bottom:10px;
+    font-weight:700;
+    color:#170C79;
+}
+
+.subject-dropdown{
+    width:100%;
+    padding:12px;
+    border-radius:14px;
+    border:2px solid #56B6C6;
+    background:#EFE3CA;
+    color:#170C79;
+    font-weight:700;
+    min-height:120px;
+    outline:none;
+}
+
+.subject-dropdown option{
+    padding:12px;
+    margin:4px 0;
+    border-radius:8px;
+}
+
+/* Highlight selected subject */
+.subject-dropdown option:checked{
+    background:#56B6C6;
+    color:#170C79;
+    font-weight:bold;
+}
+
+.subject-info{
+    display:block;
+    margin-top:8px;
+    color:#170C79;
+    opacity:.7;
+}
+
+
+

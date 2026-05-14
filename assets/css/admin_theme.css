@@ -1,0 +1,51 @@
+:root{
+    --primary:#170C79;
+    --cream:#EFE3CA;
+    --cyan:#56B6C6;
+    --light-cyan:#8ACBD0;
+}
+
+body{
+    background:var(--cream) !important;
+    color:var(--primary) !important;
+}
+
+.card-box,
+.dashboard-card,
+.table-card,
+.stats-card{
+    background:var(--cream) !important;
+    border-radius:22px;
+    box-shadow:0 12px 30px rgba(23,12,121,0.18);
+    border-top:6px solid var(--cyan);
+    color:var(--primary);
+}
+
+h1,h2,h3,h4,h5{
+    color:var(--primary) !important;
+}
+
+.table th,
+table th{
+    background:var(--primary) !important;
+    color:var(--cream) !important;
+}
+
+.table td,
+table td{
+    color:var(--primary) !important;
+    background:#fffaf0;
+}
+
+.btn-primary,
+button{
+    background:var(--primary) !important;
+    color:var(--cream) !important;
+    border:none;
+}
+
+.btn-primary:hover,
+button:hover{
+    background:var(--cyan) !important;
+    color:var(--primary) !important;
+}

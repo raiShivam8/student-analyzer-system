@@ -1,0 +1,147 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+
+body{
+    min-height:100vh;
+    padding:30px;
+    background:linear-gradient(135deg,#170C79,#56B6C6,#8ACBD0);
+}
+
+.marks-container{max-width:1200px;margin:auto}
+
+.page-header{text-align:center;margin-bottom:28px}
+.page-header h2{color:#EFE3CA;font-size:38px}
+.page-header p{color:#EFE3CA;opacity:.85}
+
+.avg-card{
+    background:#EFE3CA;
+    padding:24px;
+    border-radius:24px;
+    text-align:center;
+    margin-bottom:24px;
+    box-shadow:0 14px 35px rgba(23,12,121,.25);
+}
+
+.avg-card h3{color:#170C79}
+.avg-number{font-size:46px;font-weight:800;color:#170C79}
+
+.table-card{
+    background:#EFE3CA;
+    padding:22px;
+    border-radius:24px;
+    height:500px;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    box-shadow:0 14px 35px rgba(23,12,121,.25);
+}
+
+.table-responsive{
+    flex:1;
+    overflow:auto;
+    border-radius:16px;
+    border:1px solid #8ACBD0;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    table-layout:fixed; /* ✅ important */
+    background:#fffaf0;
+}
+
+table th{
+    background:#170C79;
+    color:#EFE3CA;
+    padding:16px;
+    text-align:left;
+    font-weight:800;
+}
+
+table td{
+    padding:16px;
+    border-bottom:1px solid #d6d3c4;
+    color:#170C79;
+    vertical-align:middle;
+    word-wrap:break-word;
+}
+
+/* Column Widths */
+table th:nth-child(1),
+table td:nth-child(1){
+    width:28%;
+}
+
+table th:nth-child(2),
+table td:nth-child(2){
+    width:22%;
+}
+
+table th:nth-child(3),
+table td:nth-child(3){
+    width:20%;
+}
+
+table th:nth-child(4),
+table td:nth-child(4){
+    width:30%;
+}
+
+.status{
+    padding:6px 12px;
+    border-radius:20px;
+    font-weight:700;
+}
+
+.good{background:#d8f5f7;color:#170C79}
+.weak{background:#ffe0e0;color:#b91c1c}
+
+.pending-row{background:#fff4d8}
+.pending-text{color:#170C79;font-weight:700}
+
+.back-btn{text-align:center;margin-top:22px}
+.back-btn a{
+    background:#EFE3CA;
+    color:#170C79;
+    padding:12px 22px;
+    border-radius:14px;
+    font-weight:700;
+    text-decoration:none;
+}
+
+.pending-row td{
+    background:#EFE3CA;
+    color:#170C79;
+}
+
+.pending-mark{
+    color:#d97706;
+    font-weight:800;
+}
+
+.pending-badge{
+    display:inline-block;
+    background:#fff3cd;
+    color:#170C79;
+    padding:7px 14px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:800;
+    border:1px solid #f59e0b;
+}
+
+/* Hover */
+table tr:hover td{
+    background:#eefbfc;
+}
+
+table th,
+table td{
+    text-align:left;
+    vertical-align:middle;
+}
+
+@media(max-width:768px){
+    body{padding:18px}
+    .page-header h2{font-size:28px}
+    .table-card{height:420px;padding:16px}
+}
